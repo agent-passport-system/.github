@@ -26,6 +26,10 @@ npm, license and OpenSSF badges refer to the TypeScript SDK. PyPI refers to the 
 | Verify APS artifacts in Rust | [Rust verifiers](https://github.com/agent-passport-system/agent-passport-rust) |
 | Study changes to agent authority | [Authority lifecycle research](https://github.com/agent-passport-system/agent-authority-lifecycle) |
 
+## Ask and discuss
+
+[Discussions](https://github.com/agent-passport-system/agent-passport-system/discussions) are for questions about using APS, integration ideas and showing what you built. [Start here](https://github.com/agent-passport-system/agent-passport-system/discussions/287) says where to post.
+
 ## Reference implementations and demos
 
 | System | Work in this organization |
@@ -48,6 +52,8 @@ These entries describe work in the linked repositories. Their READMEs define the
 ## Contribute
 
 Choose a repository and read its contribution instructions where provided. Bug reports with a reproducible example, documentation improvements and verifier work are welcome.
+
+Issues labeled [help wanted](https://github.com/search?q=org%3Aagent-passport-system+is%3Aopen+is%3Aissue+label%3A%22help+wanted%22&type=issues) are scoped tasks open for anyone to take. [CONTRIBUTING.md](https://github.com/agent-passport-system/.github/blob/main/CONTRIBUTING.md) lists what a pull request needs.
 
 The protocol and core SDKs use Apache-2.0. Each repository states its own license.
 
